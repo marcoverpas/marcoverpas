@@ -13,6 +13,7 @@
   - [An empirical SFC macroeconomic model for Italy using Bimets package](https://github.com/marcoverpas/Italy-SFC-Model) (`R`) :chart_with_upwards_trend:
   - [Other code from my publications](https://github.com/marcoverpas/Other_codes_from_my_publications) (`R`,`EViews`) :chart_with_upwards_trend:
 - Lectures on SFC models and other non-neoclassical models:
+  - [Money, Interdependencies and the Ecosystem: Hybrid Stock-Flow Consistent Models in R](https://github.com/marcoverpas/Beijing_lectures_2026) (`R`, `HTML`) :teacher: :new: 🚧
   - [Modelling Monetary Economies of Production: Integrating SFC, IO and ABM Approaches, University of Leeds, 2026](https://github.com/marcoverpas/Leeds_lectures_2026) (`R`, `HTML`) :teacher: :new:
   - [Modelling the Ecological Transition Through a Simple IO-SFC Model, University of Florence, 2025](https://github.com/marcoverpas/keynote_speech_Florence) (`R`) :teacher:
   - [PhD Lectures on TMC and SFC models, University of Macerata, 2025-2026](https://github.com/marcoverpas/PhD_Lectures_Macerata_2025) (`R`) :teacher:
